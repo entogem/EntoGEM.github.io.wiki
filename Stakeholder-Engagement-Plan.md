@@ -1,1 +1,0 @@
-This wiki will be used to house the EntoGEM stakeholder engagement and communication plan.
